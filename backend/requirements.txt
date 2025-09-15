@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+asyncpg
+qdrant-client
+sentence-transformers
+transformers
+llama-cpp-python
+aiohttp
+PyPDF2
+beautifulsoup4
+python-multipart
+nltk
+pydantic
+tenacity
